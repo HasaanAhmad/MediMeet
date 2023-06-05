@@ -2,3 +2,5 @@
 /Client/JavaApplication5/nbproject/private/
 /Client/MediMeet/nbproject/private/
 /Client/MediMeet/build/
+config.bat
+node_modules
